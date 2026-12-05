@@ -58,7 +58,7 @@
     {
       "name": "android-android-profiler",
       "version": "0.1.0",
-      "description": "Records and analyzes Android performance data and diagnoses performance bottlenecks across user apps, system apps, and system services, even if the user does not explicitly mention profiling or traces. Use when: recording system traces, CPU call stacks, Vulkan GPU/DRM memory, or Java/native heap profiles; analyzing Perfetto traces for UI jank, frame drops, ANRs, or app startup latency issues; investigating CPU bottlenecks, IPC/Binder storms, or thread scheduling stalls; diagnosing battery drain, modem power rails, and kernel wake locks; debugging memory pressure, Low Memory Kills (LMK), OOMs, leaks, and allocation churn; performing A/B baseline trace comparisons to find regressions; executing ad hoc PerfettoSQL queries on Android traces.",
+      "description": "Records and analyzes Android performance data and diagnoses bottlenecks across user apps, system apps, and system services, even when profiling or traces aren't mentioned. Use when: recording system traces, CPU call stacks, or Java/native heap profiles; analyzing Perfetto traces for UI jank, frame drops, ANRs, or app startup latency; investigating CPU bottlenecks, IPC/Binder storms, or thread scheduling stalls; querying battery, power rail, and wake lock data in traces; debugging memory pressure, Low Memory Kills (LMK), OOMs, leaks, and allocation churn; comparing two traces; executing ad hoc PerfettoSQL queries on Android traces. Don't use for: non-Android systems, backend server or RPC profiling, aggregate production telemetry, or non-Perfetto SQL.",
       "source": "./plugins/android-android-profiler"
     },
     {
@@ -166,13 +166,13 @@
     {
       "name": "android-litert-lm",
       "version": "0.1.0",
-      "description": "Builds an Android app that runs an open text LLM on the device, on the CPU or the GPU, with the LiteRT-LM Kotlin API (com.google.ai.edge.litertlm:litertlm-android). Use this skill when creating a chat, summarization, or extraction feature with a .litertlm model from Hugging Face litert-community (Gemma, Qwen, Llama, Phi), including the Gradle dependency, the GPU manifest entries, getting the model file onto the device, Engine initialization off the main thread, a streamed multi-turn Conversation with sendMessageAsync, and the AndroidViewModel and Compose screen. Don't use for running .tflite vision, audio, or embedding models with the CompiledModel API, for image or audio input, tool calling, or NPU backends, or for converting models.",
+      "description": "Builds an Android app running an open text LLM on-device (CPU or GPU) with the LiteRT-LM Kotlin API (com.google.ai.edge.litertlm:litertlm-android). Use it for a chat, summarization, or extraction feature with a .litertlm model from Hugging Face litert-community (Gemma, Qwen, Llama, Phi), including the Gradle dependency, GPU manifest entries, getting the model onto the device, Engine initialization off the main thread, streamed multi-turn Conversation (sendMessageAsync), and the AndroidViewModel and Compose screen. Also fixes chat apps that create a new Engine and Conversation per message (slow-starting replies, growing memory, forgotten earlier messages). Don't use for .tflite vision, audio, or embedding models (CompiledModel API), image or audio input, tool calling, NPU backends, or converting models.",
       "source": "./plugins/android-litert-lm"
     },
     {
       "name": "android-litert-runtime",
       "version": "0.1.0",
-      "description": "Configures and implements LiteRT (.tflite) on-device inference on Android in Kotlin using the CompiledModel API on CPU and GPU. Use this skill for any Android LiteRT or .tflite task, including Gradle setup, image classification or vision/audio/embedding helpers, TensorBuffer reuse, CPU memory optimization, Bitmap preprocessing, AndroidViewModel GPU-to-CPU fallback with warm-up on a single-thread dispatcher, LiteRT in Google Play services (play-services-litert), migrating from legacy org.tensorflow.lite.Interpreter, GpuDelegate, or play-services-tflite, and latency benchmarking. Don't use for running generative text LLMs with .litertlm files or for Python model conversion.",
+      "description": "Configures and implements LiteRT (.tflite) on-device inference on Android in Kotlin with the CompiledModel API (CPU, GPU). Use it for any Android LiteRT or .tflite task, including Gradle setup, image classification or vision/audio/embedding helpers, TensorBuffer reuse, CPU memory optimization, Bitmap preprocessing, AndroidViewModel GPU-to-CPU fallback with warm-up on a single-thread dispatcher, LiteRT in Google Play services (play-services-litert), migrating from org.tensorflow.lite.Interpreter, GpuDelegate, or play-services-tflite, and latency benchmarking. Also fixes an app that already runs a model whose results differ from Python's on the same input (writeFloat silently writes a shorter array; getPixels can't read HARDWARE bitmaps), freezes during inference, or reloads the model on rotation. Don't use for text LLMs (.litertlm) or Python model conversion.",
       "source": "./plugins/android-litert-runtime"
     },
     {
@@ -262,7 +262,7 @@
     {
       "name": "android-wear-compose-m3",
       "version": "0.1.0",
-      "description": "Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) Android watch and wearable apps. Covers creating, updating, and migrating projects (Material 2.5 and Horologist migration) using androidx.wear.compose.material3, androidx.wear.compose.foundation, and androidx.wear.compose.navigation3, including AppScaffold, ScreenScaffold, TransformingLazyColumn, one-handed gestures, ambient mode, and previews. Don't use for mobile, tablet, or TV Compose apps.",
+      "description": "Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) Android watch and wearable apps. Covers creating, updating, and migrating projects (from XML Views, Material 2.5, and Horologist) using androidx.wear.compose.material3, androidx.wear.compose.foundation, and androidx.wear.compose.navigation3, including AppScaffold, ScreenScaffold, TransformingLazyColumn, one-handed gestures, ambient mode, and previews. Don't use for mobile, tablet, or TV Compose apps.",
       "source": "./plugins/android-wear-compose-m3"
     },
     {
