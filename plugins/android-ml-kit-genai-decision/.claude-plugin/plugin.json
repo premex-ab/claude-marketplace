@@ -1,0 +1,5 @@
+{
+  "name": "android-ml-kit-genai-decision",
+  "version": "0.1.0",
+  "description": "Implements fast (under 50ms incremental per batched question), calibrated on-device structured decisions in Android apps using the ML Kit GenAI Decisions API (com.google.mlkit:genai-decision:1.0.0-alpha1) backed by AICore and Gemini Nano. Use this skill when adding DecisionMaking.getClient(), DecisionMaker, BooleanQuestion, ChoiceQuestion, ScoreQuestion, decisionRequest batching over shared text or multimodal ImagePart(Bitmap) state, calibrated probability thresholds, out-of-domain intent routing, ordered rubric scoring, warmup(), or GenAiException retry and fallback logic. Don't use for free-form text generation or @Generable JSON extraction (suggest the ML Kit GenAI Prompt API), multi-turn autonomous tool-calling loops or AppFunctions orchestration (suggest the ML Kit GenAI Agent API), or custom .tflite or .litertlm model weights (suggest LiteRT or LiteRT-LM)."
+}

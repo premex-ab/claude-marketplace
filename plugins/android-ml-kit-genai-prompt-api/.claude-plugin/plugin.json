@@ -1,5 +1,5 @@
 {
   "name": "android-ml-kit-genai-prompt-api",
   "version": "0.1.0",
-  "description": "Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use this skill to send natural language requests on-device to Gemini Nano, use structured output with Prompt API, implement prefix caching, optimize the current prompt, or apply best practices.\""
+  "description": "Analyzes Android codebases to implement the ML Kit GenAI Prompt API. Use this skill to send natural language requests on-device to Gemini Nano, configure sampling parameters such as topP, use structured output, implement prefix caching, invoke AppFunctions or dynamic tools with function calling, or optimize prompts. Don't use for multi-step agentic tool loops (suggest Agent API) or cloud Gemini APIs."
 }
