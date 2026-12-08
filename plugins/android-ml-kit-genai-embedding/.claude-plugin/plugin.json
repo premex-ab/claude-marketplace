@@ -1,0 +1,5 @@
+{
+  "name": "android-ml-kit-genai-embedding",
+  "version": "0.1.0",
+  "description": "Implements on-device text and multimodal vector embeddings and AppSearch semantic search in Android apps with ML Kit GenAI Embeddings (com.google.mlkit:genai-embedding:1.0.0-alpha2, EmbeddingGemma). Use this skill when configuring EmbeddingGeneration.getEmbeddingModels(), EmbeddingModel lifecycles, TaskConfig retrieval or similarity tasks, Matryoshka Representation Learning (MRL) outputDimension truncation, countTokens() or REQUEST_TOO_LARGE input budgeting, modelSignature or deprecationDate reindexing, or WorkManager and quota handling for embeddings. Don't use for free-form text generation or @Generable JSON (suggest the ML Kit GenAI Prompt API), typed boolean, choice, or score decisions (suggest the ML Kit GenAI Decisions API), multi-turn tool-calling agents (suggest the ML Kit GenAI Agent API), or cloud Vertex AI embeddings."
+}
