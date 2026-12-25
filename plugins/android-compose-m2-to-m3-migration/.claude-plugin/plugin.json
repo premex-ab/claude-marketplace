@@ -1,0 +1,5 @@
+{
+  "name": "android-compose-m2-to-m3-migration",
+  "version": "0.1.0",
+  "description": "Migrates Android Jetpack Compose code, themes, tokens, and UI components from Material 2 (androidx.compose.material) to Material 3 (androidx.compose.material3) in an Android project, adopting Material 3 styling defaults while preserving explicit developer overrides. Use this skill when migrating Compose UI from Material 2 to Material 3, removing legacy androidx.compose.material imports or Gradle dependencies, resolving M2 and M3 theme mismatches, or updating M2 components such as Surface, Card, Scaffold, ModalBottomSheetLayout, PullRefresh, ContentAlpha, Typography, and Colors. Don't use for migrating Android XML Views to Jetpack Compose, Wear OS, TV, Android XR, or Glance surfaces."
+}
