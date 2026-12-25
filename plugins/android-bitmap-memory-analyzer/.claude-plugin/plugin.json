@@ -1,0 +1,5 @@
+{
+  "name": "android-bitmap-memory-analyzer",
+  "version": "0.1.0",
+  "description": "Measures and diagnoses Android bitmap memory (Bitmap Memory Analyzer), producing a four-section audit report and before-and-after verification covering native heap, bitmap allocations, GPU Graphics, background onTrimMemory (TRIM_MEMORY_UI_HIDDEN) memory eviction, oversized decodes, and duplicate, empty, or trimmable bitmaps across physical devices and emulators. Use this skill when analyzing Android bitmap or image memory, benchmarking TRIM_MEMORY_UI_HIDDEN memory eviction, attributing retained bitmaps to Glide, Coil, Fresco, Lottie, or Compose from heap dumps, checking Google Play Android vitals bitmap memory thresholds, or recommending fixes across RAM tiers. Don't use for non-bitmap heap profiling (suggest the android-profiler skill), AppWidget RemoteViews limits (suggest the glance-appwidget-updates-and-memory skill), startup/jank profiling, or CPU/battery analysis."
+}

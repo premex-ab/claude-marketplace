@@ -58,7 +58,7 @@
     {
       "name": "android-android-profiler",
       "version": "0.1.0",
-      "description": "Records and analyzes Android performance data and diagnoses bottlenecks across user apps, system apps, and system services, even when profiling or traces aren't mentioned. Use when: recording system traces, CPU call stacks, or Java/native heap profiles; analyzing Perfetto traces for UI jank, frame drops, ANRs, or app startup latency; investigating CPU bottlenecks, IPC/Binder storms, or thread scheduling stalls; querying battery, power rail, and wake lock data in traces; debugging memory pressure, Low Memory Kills (LMK), OOMs, leaks, and allocation churn; comparing two traces; executing ad hoc PerfettoSQL queries on Android traces. Don't use for: non-Android systems, backend server or RPC profiling, aggregate production telemetry, or non-Perfetto SQL.",
+      "description": "Records and analyzes Android performance data and diagnoses bottlenecks across user apps, system apps, and system services, even when profiling or traces aren't mentioned. Use when: recording system traces, CPU call stacks, Java/native heap profiles, or memory leaks with LeakCanary; analyzing Perfetto traces for UI jank, frame drops, ANRs, or app startup latency; investigating CPU or GPU bottlenecks, IPC/Binder storms, or thread scheduling stalls; querying battery, power rail, and wake lock data in traces; debugging memory pressure, Low Memory Kills (LMK), OOMs, leaks, and allocation churn; comparing two traces; executing ad hoc PerfettoSQL queries on Android traces. Don't use for: non-Android systems, backend server or RPC profiling, aggregate production telemetry, or non-Perfetto SQL.",
       "source": "./plugins/android-android-profiler"
     },
     {
@@ -74,6 +74,12 @@
       "source": "./plugins/android-appfunctions"
     },
     {
+      "name": "android-bitmap-memory-analyzer",
+      "version": "0.1.0",
+      "description": "Measures and diagnoses Android bitmap memory (Bitmap Memory Analyzer), producing a four-section audit report and before-and-after verification covering native heap, bitmap allocations, GPU Graphics, background onTrimMemory (TRIM_MEMORY_UI_HIDDEN) memory eviction, oversized decodes, and duplicate, empty, or trimmable bitmaps across physical devices and emulators. Use this skill when analyzing Android bitmap or image memory, benchmarking TRIM_MEMORY_UI_HIDDEN memory eviction, attributing retained bitmaps to Glide, Coil, Fresco, Lottie, or Compose from heap dumps, checking Google Play Android vitals bitmap memory thresholds, or recommending fixes across RAM tiers. Don't use for non-bitmap heap profiling (suggest the android-profiler skill), AppWidget RemoteViews limits (suggest the glance-appwidget-updates-and-memory skill), startup/jank profiling, or CPU/battery analysis.",
+      "source": "./plugins/android-bitmap-memory-analyzer"
+    },
+    {
       "name": "android-camerax",
       "version": "0.1.0",
       "description": "Provide technical guidance for Android camera development with CameraX. Use when implementing camera features, handling asynchronous recording lifecycles, wiring low-level hardware interop using CameraX, or integrating ML Kit or Media3 effects.",
@@ -84,6 +90,12 @@
       "version": "1.0.0",
       "description": "Bootstraps Google's `android` CLI on developer machines and CI runners, keeps it fresh daily via a SessionStart hook, and provides migration guidance from legacy sdkmanager/avdmanager-based pipelines. Includes the `android-cli-setup` skill for local dev bootstrapping, the `android-cli-ci` skill for CI/CD setup (GitHub Actions, GitLab, CircleCI, Bitrise, Jenkins, Buildkite, self-hosted) with per-platform reference workflows and a sdkmanager migration guide, plus /android-cli-status, /android-cli-update, /android-cli-reset slash commands.",
       "source": "./plugins/android-cli"
+    },
+    {
+      "name": "android-compose-m2-to-m3-migration",
+      "version": "0.1.0",
+      "description": "Migrates Android Jetpack Compose code, themes, tokens, and UI components from Material 2 (androidx.compose.material) to Material 3 (androidx.compose.material3) in an Android project, adopting Material 3 styling defaults while preserving explicit developer overrides. Use this skill when migrating Compose UI from Material 2 to Material 3, removing legacy androidx.compose.material imports or Gradle dependencies, resolving M2 and M3 theme mismatches, or updating M2 components such as Surface, Card, Scaffold, ModalBottomSheetLayout, PullRefresh, ContentAlpha, Typography, and Colors. Don't use for migrating Android XML Views to Jetpack Compose, Wear OS, TV, Android XR, or Glance surfaces.",
+      "source": "./plugins/android-compose-m2-to-m3-migration"
     },
     {
       "name": "android-credential-holder",
@@ -280,7 +292,7 @@
     {
       "name": "android-wear-widgets",
       "version": "0.1.0",
-      "description": "Create, migrate, update, and verify Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use this skill when implementing GlanceWearWidget, GlanceWearWidgetService, WearWidgetDocument, Remote Compose UI primitives (RemoteColumn, RemoteRow, RemoteBox, RemoteText, RemoteImage, RemoteButton), local state with MutableRemoteInt and valueChangeAction, click actions with rememberPendingIntentAction, widget provider XML containers (SMALL and LARGE), rectangular widget picker PNG previews, or migrating legacy ProtoLayout TileService tiles to Wear OS widgets. Don't use for mobile home screen AppWidgetProvider or GlanceAppWidget implementations, watch face complications, or full-screen Wear OS activities.",
+      "description": "Creates, migrates, updates, and verifies Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use this skill when implementing GlanceWearWidget, GlanceWearWidgetService, WearWidgetDocument, Remote Compose UI primitives (RemoteColumn, RemoteRow, RemoteBox, RemoteText, RemoteImage, RemoteButton), local state with MutableRemoteInt and valueChangeAction, click actions with rememberPendingIntentAction, widget provider XML containers (SMALL and LARGE), rectangular widget picker PNG previews, or migrating legacy ProtoLayout TileService tiles to Wear OS widgets. Don't use for mobile home screen AppWidgetProvider or GlanceAppWidget implementations, watch face complications, or full-screen Wear OS activities.",
       "source": "./plugins/android-wear-widgets"
     },
     {
